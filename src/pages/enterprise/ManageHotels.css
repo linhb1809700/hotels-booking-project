@@ -1,0 +1,120 @@
+.manage-hotels-page {
+  padding: 2rem 0;
+}
+
+.manage-hotels-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.manage-hotels-empty {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+}
+
+.manage-hotels-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.manage-hotel-card {
+  background-color: var(--white);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 200px 1fr auto;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.manage-hotel-image {
+  width: 200px;
+  height: 150px;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: var(--bg-color);
+}
+
+.manage-hotel-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.manage-hotel-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--border-color);
+  color: var(--text-light);
+}
+
+.manage-hotel-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.manage-hotel-info h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.manage-hotel-description {
+  color: var(--text-light);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.manage-hotel-details {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.manage-hotel-details span {
+  font-size: 0.875rem;
+  color: var(--text-color);
+}
+
+.manage-hotel-meta {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  margin-top: auto;
+}
+
+.manage-hotel-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-self: start;
+}
+
+@media (max-width: 768px) {
+  .manage-hotel-card {
+    grid-template-columns: 1fr;
+  }
+
+  .manage-hotel-image {
+    width: 100%;
+  }
+
+  .manage-hotel-actions {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .manage-hotel-actions .btn {
+    flex: 1;
+  }
+}
+

@@ -1,0 +1,191 @@
+.admin-page {
+  padding: 2rem 0;
+}
+
+.admin-empty {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+}
+
+.admin-section {
+  margin-bottom: 3rem;
+}
+
+.admin-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+}
+
+/* Table Styles */
+.admin-table-container {
+  overflow-x: auto;
+  background-color: var(--white);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  padding: 1rem;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table thead {
+  background-color: var(--bg-color);
+}
+
+.admin-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-color);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.admin-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-color);
+}
+
+.admin-table tbody tr:hover {
+  background-color: var(--bg-color);
+}
+
+.form-select-sm {
+  padding: 0.5rem;
+  font-size: 0.875rem;
+}
+
+/* Hotel List Styles */
+.admin-hotels-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.admin-hotel-card {
+  background-color: var(--white);
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.admin-hotel-image {
+  width: 150px;
+  height: 120px;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: var(--bg-color);
+}
+
+.admin-hotel-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.admin-hotel-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--border-color);
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
+
+.admin-hotel-info h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+.admin-hotel-info p {
+  color: var(--text-light);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.admin-hotel-details {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+  color: var(--text-light);
+}
+
+.admin-hotel-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Notification Form */
+.admin-notification-form {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  max-width: 800px;
+}
+
+.admin-user-select {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background-color: var(--bg-color);
+}
+
+.admin-user-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s;
+}
+
+.admin-user-checkbox:hover {
+  background-color: var(--white);
+}
+
+.admin-user-checkbox input[type="checkbox"] {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .admin-hotel-card {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-hotel-image {
+    width: 100%;
+  }
+
+  .admin-hotel-actions {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .admin-hotel-actions .btn {
+    flex: 1;
+  }
+
+  .admin-table-container {
+    overflow-x: scroll;
+  }
+}
+
